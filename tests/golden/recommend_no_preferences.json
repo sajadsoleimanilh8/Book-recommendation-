@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "scenario": {},
+    "n": 10,
+    "deterministic_prefix": 8,
+    "note": "positions beyond the prefix are bandit exploration and are not pinned"
+  },
+  "results": [
+    {
+      "rank": 1,
+      "title": "Tan Lines",
+      "author": "Katherine Applegate",
+      "final_score": 0.8804
+    },
+    {
+      "rank": 2,
+      "title": "The Shepherd's Crown",
+      "author": "Terry Pratchett",
+      "final_score": 0.8254
+    },
+    {
+      "rank": 3,
+      "title": "Historic Indiana",
+      "author": "Julia Henderson Levering",
+      "final_score": 0.8141
+    },
+    {
+      "rank": 4,
+      "title": "Managing Tourism and Hospitality Services",
+      "author": "B. Prideaux, Gianna Moscardo, Eric Laws",
+      "final_score": 0.79
+    },
+    {
+      "rank": 5,
+      "title": "The Floating Islands",
+      "author": "Rachel Neumeier",
+      "final_score": 0.7702
+    },
+    {
+      "rank": 6,
+      "title": "Slowly, I Start to See",
+      "author": "John M. Schreiner",
+      "final_score": 0.7695
+    },
+    {
+      "rank": 7,
+      "title": "The American Illustrated Medical Dictionary",
+      "author": "Unknown",
+      "final_score": 0.7649
+    },
+    {
+      "rank": 8,
+      "title": "How the Bible Actually Works",
+      "author": "Peter Enns",
+      "final_score": 0.7636
+    }
+  ]
+}
